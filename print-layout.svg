@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="62mm" height="100mm" viewBox="0 0 620 1000">
+<rect width="620" height="1000" fill="#fff"/>
+<defs><filter id="sticker-gray" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="gamma" amplitude="1" exponent="1.65" offset="0"/><feFuncG type="gamma" amplitude="1" exponent="1.65" offset="0"/><feFuncB type="gamma" amplitude="1" exponent="1.65" offset="0"/></feComponentTransfer></filter></defs>
+<image id="unit-model" x="45" y="35" width="530" height="710" preserveAspectRatio="xMidYMid meet"/>
+<g id="sticker-references" visibility="hidden">
+<rect x="70" y="770" width="130" height="130" fill="none" stroke="#999" stroke-width="1"/><image id="sticker-dot" x="80" y="780" width="110" height="110" preserveAspectRatio="xMidYMid meet" opacity="1" filter="url(#sticker-gray)"/>
+<rect x="245" y="770" width="130" height="130" fill="none" stroke="#999" stroke-width="1"/><image id="sticker-line" x="255" y="780" width="110" height="110" preserveAspectRatio="xMidYMid meet" opacity="1" filter="url(#sticker-gray)"/>
+<rect x="420" y="770" width="130" height="130" fill="none" stroke="#999" stroke-width="1"/><image id="sticker-face" x="430" y="780" width="110" height="110" preserveAspectRatio="xMidYMid meet" opacity="1" filter="url(#sticker-gray)"/>
+</g></svg>
